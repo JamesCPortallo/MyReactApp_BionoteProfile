@@ -1,0 +1,107 @@
+.professional-content {
+  padding: 30px 20px;
+  background-color: #f9f9fb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.professional-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.professional-header h1 {
+  font-size: 3rem;
+  color: #1e2a44;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  color: #666;
+  margin: 0 0 20px 0;
+  font-weight: 500;
+}
+
+.header-underline {
+  width: 700px;
+  height: 5px;
+  background: linear-gradient(90deg, #181818, #7e7d7e);
+  border-radius: 3px;
+  margin: 0 auto;
+}
+
+.section-centered {
+  width: 100%;
+  max-width: 720px;
+  text-align: center;
+  margin-bottom: 0px;
+}
+
+.section-centered h2 {
+  font-size: 2rem;
+  color: #1e2a44;
+  margin-bottom: 0px;
+  font-weight: 600;
+}
+
+.experience-item,
+.education-item {
+  background: f9f9fb;
+  padding: 28px;
+  border-radius: 16px;
+  margin-top: 0px;
+  transition: transform 0.3s ease;
+}
+
+.experience-item h3,
+.education-item h3 {
+  font-size: 1.5rem;
+  color: #1e2a44;
+  margin: 0 0 10px 0;
+}
+
+.date {
+  color: #888;
+  font-style: italic;
+  font-size: 0.98rem;
+  margin: 8px 0;
+}
+
+.school {
+  font-weight: 600;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+
+.projects-list {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0 0;
+}
+
+.projects-list li {
+  font-size: 1.2rem;
+  padding: 14px 0;
+  color: #444;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .professional-header h1 {
+    font-size: 2.4rem;
+  }
+  .section-centered h2 {
+    font-size: 1.8rem;
+  }
+  .professional-content {
+    padding: 40px 15px;
+  }
+}

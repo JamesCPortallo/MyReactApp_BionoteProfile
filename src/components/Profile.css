@@ -1,0 +1,74 @@
+.profile-sidebar {
+  background-color: #1e2a44;
+  color: white;
+  padding: 40px 30px;
+  min-height: 100vh;
+  text-align: center;                    /* Already centered */
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;                   /* This ensures everything stays centered */
+}
+
+.profile-image-container {
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+
+.profile-name {
+  font-size: 2.2rem;
+  margin: 15px 0 5px;
+}
+
+.profile-title {
+  color: #a0d2ff;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+/* Sections now centered with max-width for readability */
+.section {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 450px;   /* ← Increase this to 420px or 440px when sidebar is wider */
+  text-align: center;
+}
+
+.section h3 {
+  color: #a0d2ff;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #334466;
+  padding-bottom: 8px;
+  display: inline-block;                 /* Makes the underline only as wide as text */
+}
+
+.skills-list, 
+.interests-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li, 
+.interests-list li {
+  margin: 0px 0;
+  padding: 12px;
+  /*background: rgba(255, 255, 255, 0.08);*/
+  border-radius: 5px;
+  font-size: 0.98rem;
+  /*transition: all 0.3s ease;*/
+}
+/*
+.skills-list li:hover, 
+.interests-list li:hover {
+  background: rgba(160, 210, 255, 0.2);
+  transform: translateY(-2px);
+}*/
