@@ -1,15 +1,17 @@
-// src/App.jsx
+
 import React from "react";
-import Profile from "./components/Profile.jsx";           // Fixed path
-import ProfessionalProf from "./components/ProfessionalProf.jsx"; // Fixed path
-import "./App.css";
+import { Container, Box } from "@mui/material";
+import Profile from "./components/Profile";
+import ProfessionalProf from "./components/ProfessionalProf";
 
 function App() {
   return (
-    <div className="app-container">
+    <Box sx={{ display: "flex", minHeight: "100vh", bgcolor: "#f5f5f5" }}>
       <Profile />
-      <ProfessionalProf />
-    </div>
+      <Box component="main" sx={{ flexGrow: 1, p: { xs: 3, md: 6 } }}>
+        <ProfessionalProf />
+      </Box>
+    </Box>
   );
 }
 
